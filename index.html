@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Yukta Badhe - Aspiring Software Developer" />
+  <title>Yukta Badhe | Software Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/4414/4414199.png" />
+  <!-- Google Fonts - Professional Typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome for Icons -->
+  <script src="https://kit.fontawesome.com/a81368914c.js" crossorigin="anonymous" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a href="#home" class="logo" aria-label="Yukta Badhe portfolio home">Yukta Badhe</a>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" aria-label="Toggle dark/light theme">
+        <i class="fas fa-moon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-content">
+        <h1>Hi, I'm <span class="name-highlight">Yukta Badhe</span>.</h1>
+        <h2 class="typing-animation" aria-live="polite" >
+           Aspiring Software Engineer
+        </h2>
+        <p>
+          I am a Computer Science Engineering student from Maharashtra, India, passionate about creating
+          seamless user experiences and contributing to open-source projects. I aim to build modern,
+          scalable software solutions through continuous learning and problem solving.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary" aria-label="View Projects">View Projects</a>
+          <a href="./Yukta_badhe_resume.docx" target="_blank" rel="noopener" class="btn btn-secondary" aria-label="Download Resume">
+            Download Resume
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/yukkbadhe" target="_blank" rel="noopener" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/yukta-badhe-35522a330/" target="_blank" rel="noopener" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+     <div class="hero-image">
+    <img src="./profile.png"
+         alt="Yukta Badhe Profile Photo"
+         class="profile-photo">
+</div>
+      </div>
+     <canvas id="hero-bg-canvas" aria-hidden="true"></canvas> 
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="about-section reveal">
+      <h2>About Me</h2>
+      <p>
+        I am pursuing a Bachelor of Engineering in Computer Science. I am deeply interested in software
+        development, especially frontend technologies. With a passion for problem-solving and a commitment
+        to continuous learning, I thrive on tackling new challenges. I actively contribute to open-source
+        projects to sharpen my skills. My career goal is to become a skilled software developer who
+        builds impactful and innovative solutions.
+      </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills-section reveal">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <article class="skill-card" aria-label="Programming Languages">
+          <h3>Programming</h3>
+          <ul class="skill-list">
+            <li><span>C</span><div class="skill-bar" data-skill="85%"></div></li>
+            <li><span>C++</span><div class="skill-bar" data-skill="80%"></div></li>
+            <li><span>Java</span><div class="skill-bar" data-skill="75%"></div></li>
+            <li><span>Python</span><div class="skill-bar" data-skill="70%"></div></li>
+          </ul>
+        </article>
+
+        <article class="skill-card" aria-label="Frontend Development">
+          <h3>Frontend</h3>
+          <ul class="skill-list">
+            <li><span>HTML5</span><div class="skill-bar" data-skill="90%"></div></li>
+            <li><span>CSS3</span><div class="skill-bar" data-skill="85%"></div></li>
+            <li><span>JavaScript</span><div class="skill-bar" data-skill="80%"></div></li>
+            <li><span>Bootstrap</span><div class="skill-bar" data-skill="75%"></div></li>
+          </ul>
+        </article>
+
+        <article class="skill-card" aria-label="Backend Development">
+          <h3>Backend</h3>
+          <ul class="skill-list">
+            <li><span>Node.js</span><div class="skill-bar" data-skill="60%"></div></li>
+          </ul>
+        </article>
+
+        <article class="skill-card" aria-label="Databases">
+          <h3>Database</h3>
+          <ul class="skill-list">
+            <li><span>SQL</span><div class="skill-bar" data-skill="65%"></div></li>
+          </ul>
+        </article>
+
+        <article class="skill-card" aria-label="Tools">
+          <h3>Tools</h3>
+          <ul class="skill-list">
+            <li><span>Git</span><div class="skill-bar" data-skill="85%"></div></li>
+            <li><span>GitHub</span><div class="skill-bar" data-skill="85%"></div></li>
+            <li><span>VS Code</span><div class="skill-bar" data-skill="90%"></div></li>
+          </ul>
+        </article>
+
+        <article class="skill-card" aria-label="Learning Areas">
+          <h3>Learning</h3>
+          <ul class="skill-list learning-list">
+            <li>AI</li>
+            <li>Modern Web Technologies</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects-section reveal">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid" aria-live="polite">
+        <article class="project-card" tabindex="0" aria-label="Resumefit Pro project card">
+          <div class="project-image resumefit"></div>
+          <div class="project-content">
+            <h3>Resumefit Pro</h3>
+            <p>AI-powered ATS Resume Checker to help optimize resumes for applicant tracking systems and improve job chances.</p>
+            <p><strong>Technologies:</strong> JavaScript, AI, HTML5, CSS3</p>
+            <div class="project-buttons">
+              <a href="https://github.com/yukkbadhe/Resumefit-pro" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Resumefit Pro GitHub repository">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" tabindex="0" aria-label="Psychological Test project card">
+          <div class="project-image psych-test"></div>
+          <div class="project-content">
+            <h3>Psychological Test and Analysis</h3>
+            <p>Online psychological testing platform for college students, with Marathi language support to promote mental health awareness.</p>
+            <p><strong>Technologies:</strong> JavaScript, HTML5, CSS3</p>
+            <div class="project-buttons">
+              <span class="btn btn-secondary disabled" aria-disabled="true" title="Live demo not available">Live Demo</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" tabindex="0" aria-label="Student Management System project card">
+          <div class="project-image student-management"></div>
+          <div class="project-content">
+            <h3>Student Management System</h3>
+            <p>A Java based desktop application to efficiently manage student records and data within an institution.</p>
+            <p><strong>Technologies:</strong> Java, OOP</p>
+            <div class="project-buttons">
+              <a href="https://github.com/yukkbadhe/Student-Management-System-Java" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Student Management System GitHub repository">GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="experience-section reveal">
+      <h2>Experience & Internship</h2>
+      <div class="timeline" aria-label="Professional experience timeline">
+        <div class="timeline-item" tabindex="0">
+          <span class="timeline-date">Softanic Pvt. Ltd.</span>
+          <span class="timeline-duration">Web Development Internship (1 Month)</span>
+        </div>
+        <div class="timeline-item" tabindex="0">
+          <span class="timeline-date">InternNova</span>
+          <span class="timeline-duration">Java Development Internship (6 Weeks)</span>
+        </div>
+        <div class="timeline-item" tabindex="0">
+          <span class="timeline-date">GirlScript Summer of Code (GSSoC)</span>
+          <span class="timeline-duration">Contributor 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="certifications-section reveal">
+      <h2>Certifications</h2>
+      <div class="certifications-grid">
+        <article class="certificate-card" tabindex="0">
+          <h3>Cisco Networking Academy</h3>
+          <p>Data Analytics Essentials</p>
+          <a href="#" target="_blank" rel="noopener" class="btn btn-secondary">Certificate Link</a>
+        </article>
+        <article class="certificate-card" tabindex="0">
+          <h3>IBM SkillsBuild</h3>
+          <p>Artificial Intelligence Fundamentals</p>
+          <a href="#" target="_blank" rel="noopener" class="btn btn-secondary">Certificate Link</a>
+        </article>
+        <article class="certificate-card" tabindex="0">
+          <h3>Full Stack Web Development Internship</h3>
+          <p>Internship Certificate</p>
+          <a href="#" target="_blank" rel="noopener" class="btn btn-secondary">Certificate Link</a>
+        </article>
+        <article class="certificate-card" tabindex="0">
+          <h3>Java Development Internship</h3>
+          <p>InternNova</p>
+          <a href="#" target="_blank" rel="noopener" class="btn btn-secondary">Certificate Link</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="education-section reveal">
+      <h2>Education</h2>
+      <div class="education-card" tabindex="0">
+        <h3>Bachelor of Engineering – Computer Science Engineering</h3>
+        <p>SSBT's College of Engineering and Technology, Bambhori</p>
+        <p><strong>Expected Graduation:</strong> 2027</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section reveal" aria-label="Contact form">
+      <h2>Contact Me</h2>
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Name<span aria-hidden="true">*</span></label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required aria-required="true" />
+          <small class="error-message"></small>
+        </div>
+        <div class="form-group">
+          <label for="email">Email<span aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" placeholder="Your email address" required aria-required="true" />
+          <small class="error-message"></small>
+        </div>
+        <div class="form-group">
+          <label for="message">Message<span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" placeholder="Write your message here" required aria-required="true" rows="5"></textarea>
+          <small class="error-message"></small>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+      <div class="contact-socials">
+        <a href="https://www.linkedin.com/in/yukta-badhe-35522a330/" target="_blank" rel="noopener" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="https://github.com/yukkbadhe" target="_blank" rel="noopener" aria-label="GitHub Profile"><i class="fab fa-github"></i> GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <small>© <span id="current-year"></span> Yukta Changdeo Badhe. All Rights Reserved.</small>
+      <div class="footer-socials">
+        <a href="https://github.com/yukkbadhe" target="_blank" rel="noopener" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/yukta-badhe-35522a330/" target="_blank" rel="noopener" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+      </div>
+    <button id="back-to-top" title="Back to Top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
